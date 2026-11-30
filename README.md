@@ -14,11 +14,11 @@ x install gnupg
 
 ## Code insight
 
-Total: **328,643** lines of code across **657** files in the top 5 languages.
+Total: **328,668** lines of code across **657** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 290,913 | 42,013 | 45,778 | 351 |
+| C | 290,938 | 42,031 | 45,783 | 351 |
 | CHeader | 12,254 | 6,355 | 3,511 | 158 |
 | Scheme | 6,930 | 2,786 | 1,274 | 122 |
 | Tex | 5,211 | 2,735 | 692 | 1 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,005 · **Forks**: 217 · **Open issues**: 0 · **Contributors**: 71
+- **Stars**: 1,007 · **Forks**: 216 · **Open issues**: 0 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 11346
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 11349
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 24 |
-| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 38 |
-| 90d | 2026-08-31 | 0 | 0 | 0 | 0 | 0 | 67 |
-| last180d | 2026-06-02 | 0 | 0 | 1 | 0 | 0 | 125 |
-| 360d | 2025-12-04 | 0 | 0 | 1 | 0 | 0 | 219 |
-| last720d | 2024-12-09 | 0 | 0 | 1 | 0 | 0 | 646 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 26 |
+| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 40 |
+| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 69 |
+| last180d | 2026-06-03 | 0 | 0 | 1 | 0 | 0 | 127 |
+| 360d | 2025-12-05 | 0 | 0 | 1 | 0 | 0 | 221 |
+| last720d | 2024-12-10 | 0 | 0 | 1 | 0 | 0 | 648 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for gnupg lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:29:24Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:17:12Z._
