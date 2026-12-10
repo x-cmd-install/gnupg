@@ -14,12 +14,12 @@ x install gnupg
 
 ## Code insight
 
-Total: **328,707** lines of code across **657** files in the top 5 languages.
+Total: **328,709** lines of code across **657** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 290,977 | 42,018 | 45,781 | 351 |
-| CHeader | 12,254 | 6,355 | 3,511 | 158 |
+| C | 290,967 | 42,018 | 45,781 | 351 |
+| CHeader | 12,266 | 6,356 | 3,511 | 158 |
 | Scheme | 6,930 | 2,786 | 1,274 | 122 |
 | Tex | 5,211 | 2,735 | 692 | 1 |
 | M4 | 3,147 | 1,055 | 194 | 25 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,013 · **Forks**: 216 · **Open issues**: 0 · **Contributors**: 71
+- **Stars**: 1,015 · **Forks**: 216 · **Open issues**: 0 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 11361
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 11368
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 26 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 43 |
-| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 71 |
-| last180d | 2026-06-12 | 0 | 0 | 1 | 0 | 0 | 135 |
-| 360d | 2025-12-14 | 0 | 0 | 1 | 0 | 0 | 231 |
-| last720d | 2024-12-19 | 0 | 0 | 1 | 0 | 0 | 658 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 360d | 2025-12-15 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last720d | 2024-12-20 | 0 | 0 | 1 | 0 | 0 | 665 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for gnupg lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:41:44Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:07:54Z._
