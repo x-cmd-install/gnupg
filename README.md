@@ -14,11 +14,11 @@ x install gnupg
 
 ## Code insight
 
-Total: **328,700** lines of code across **657** files in the top 5 languages.
+Total: **328,742** lines of code across **657** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 290,958 | 42,018 | 45,781 | 351 |
+| C | 290,960 | 42,018 | 45,781 | 351 |
 | CHeader | 12,266 | 6,356 | 3,511 | 158 |
 | Scheme | 6,930 | 2,786 | 1,274 | 122 |
 | Tex | 5,211 | 2,735 | 692 | 1 |
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 2 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 11369
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 2 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 11371
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 30 |
-| last60d | 2026-10-15 | 0 | 0 | 1 | 0 | 0 | 49 |
-| 90d | 2026-09-15 | 0 | 0 | 1 | 0 | 0 | 73 |
-| last180d | 2026-06-17 | 0 | 0 | 2 | 0 | 0 | 140 |
-| 360d | 2025-12-19 | 0 | 0 | 2 | 0 | 0 | 228 |
-| last720d | 2024-12-24 | 0 | 0 | 2 | 0 | 0 | 664 |
+| 30d | 2026-11-15 | 0 | 0 | 1 | 0 | 0 | 32 |
+| last60d | 2026-10-16 | 0 | 0 | 1 | 0 | 0 | 51 |
+| 90d | 2026-09-16 | 0 | 0 | 1 | 0 | 0 | 75 |
+| last180d | 2026-06-18 | 0 | 0 | 2 | 0 | 0 | 142 |
+| 360d | 2025-12-20 | 0 | 0 | 2 | 0 | 0 | 230 |
+| last720d | 2024-12-25 | 0 | 0 | 2 | 0 | 0 | 666 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for gnupg lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:36:39Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:50:10Z._
