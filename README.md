@@ -14,11 +14,11 @@ x install gnupg
 
 ## Code insight
 
-Total: **328,846** lines of code across **657** files in the top 5 languages.
+Total: **328,884** lines of code across **657** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 291,064 | 42,029 | 45,791 | 351 |
+| C | 291,102 | 42,044 | 45,795 | 351 |
 | CHeader | 12,266 | 6,356 | 3,511 | 158 |
 | Scheme | 6,930 | 2,786 | 1,274 | 122 |
 | Tex | 5,211 | 2,735 | 692 | 1 |
@@ -46,18 +46,37 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 2 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 11380
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 2 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 11382
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 1 | 0 | 0 | 38 |
-| last60d | 2026-10-20 | 0 | 0 | 1 | 0 | 0 | 57 |
-| 90d | 2026-09-20 | 0 | 0 | 1 | 0 | 0 | 81 |
-| last180d | 2026-06-22 | 0 | 0 | 2 | 0 | 0 | 148 |
-| 360d | 2025-12-24 | 0 | 0 | 2 | 0 | 0 | 236 |
-| last720d | 2024-12-29 | 0 | 0 | 2 | 0 | 0 | 675 |
+| 30d | 2026-11-20 | 0 | 0 | 1 | 0 | 0 | 32 |
+| last60d | 2026-10-21 | 0 | 0 | 1 | 0 | 0 | 57 |
+| 90d | 2026-09-21 | 0 | 0 | 1 | 0 | 0 | 74 |
+| last180d | 2026-06-23 | 0 | 0 | 2 | 0 | 0 | 147 |
+| 360d | 2025-12-25 | 0 | 0 | 2 | 0 | 0 | 230 |
+| last720d | 2024-12-30 | 0 | 0 | 2 | 0 | 0 | 677 |
+
+## Distribution status
+
+Reported by **508** distros on [repology.org](https://repology.org/project/gnupg). **25** are ✅ on the latest upstream release, **348** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.4.9` | ⚠️ outdated |
+| Debian 14 | `2.4.9` | ⚠️ outdated |
+| Debian 13 | `1.4.23` | 🪦 legacy |
+| Ubuntu 26.04 LTS | `2.4.8` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.4.4` | ⚠️ outdated |
+| Arch | `2.4.9` | ⚠️ outdated |
+| Homebrew | `2.5.24` | ⚠️ outdated |
+| Fedora rawhide | `2.4.9` | ⚠️ outdated |
+| Nix unstable | `2.4.9` | 🪦 legacy |
+| Void | `2.5.24` | ⚠️ outdated |
+| Alpine edge | `2.5.22` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.5.24` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for gnupg lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:04:57Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:05:39Z._
