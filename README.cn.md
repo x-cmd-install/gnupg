@@ -52,31 +52,12 @@ x install gnupg
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 1 | 0 | 0 | 32 |
-| last60d | 2026-10-21 | 0 | 0 | 1 | 0 | 0 | 57 |
-| 90d | 2026-09-21 | 0 | 0 | 1 | 0 | 0 | 74 |
-| last180d | 2026-06-23 | 0 | 0 | 2 | 0 | 0 | 147 |
-| 360d | 2025-12-25 | 0 | 0 | 2 | 0 | 0 | 230 |
-| last720d | 2024-12-30 | 0 | 0 | 2 | 0 | 0 | 677 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/gnupg) 上共有 **508** 个发行版报告此项目。**25** 个 ✅ 已是最新上游版本，**348** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.4.9` | ⚠️ outdated |
-| Debian 14 | `2.4.9` | ⚠️ outdated |
-| Debian 13 | `1.4.23` | 🪦 legacy |
-| Ubuntu 26.04 LTS | `2.4.8` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.4.4` | ⚠️ outdated |
-| Arch | `2.4.9` | ⚠️ outdated |
-| Homebrew | `2.5.24` | ⚠️ outdated |
-| Fedora rawhide | `2.4.9` | ⚠️ outdated |
-| Nix unstable | `2.4.9` | 🪦 legacy |
-| Void | `2.5.24` | ⚠️ outdated |
-| Alpine edge | `2.5.22` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.5.24` | ⚠️ outdated |
+| 30d | 2026-11-21 | 0 | 0 | 1 | 0 | 0 | 32 |
+| last60d | 2026-10-22 | 0 | 0 | 1 | 0 | 0 | 57 |
+| 90d | 2026-09-22 | 0 | 0 | 1 | 0 | 0 | 74 |
+| last180d | 2026-06-24 | 0 | 0 | 2 | 0 | 0 | 147 |
+| 360d | 2025-12-26 | 0 | 0 | 2 | 0 | 0 | 230 |
+| last720d | 2024-12-31 | 0 | 0 | 2 | 0 | 0 | 677 |
 
 ## 改进这些数据
 
@@ -87,4 +68,4 @@ gnupg 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T06:05:40Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:55:39Z._
