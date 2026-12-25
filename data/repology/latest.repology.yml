@@ -1,15 +1,30 @@
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.15
-  origversion: 2.0.15-1
+- repo: openindiana
+  subrepo: hipster
+  srcname: gnupg
+  binname: crypto/gnupg
+  visiblename: gnupg
+  version: 2.5.20
+  origversion: null
   status: legacy
-  vulnerable: true
+  summary: GNU Privacy Guard
+  categories:
+    - Applications/System Utilities
+- repo: openindiana
+  subrepo: hipster
+  srcname: gnupg
+  binname: crypto/gnupg
+  visiblename: gnupg
+  version: 2.5.25
+  origversion: null
+  status: newest
+  summary: GNU Privacy Guard
+  categories:
+    - Applications/System Utilities
 - repo: aix_osp
   srcname: gnupg2
   visiblename: gnupg2
-  version: 2.0.22
-  origversion: 2.0.22-1
+  version: 2.0.24
+  origversion: 2.0.24-1
   status: legacy
   vulnerable: true
 - repo: aixtoolbox
@@ -23,17 +38,6 @@
     - GPLv3+
   categories:
     - Applications/System
-- repo: openindiana
-  subrepo: hipster
-  srcname: gnupg
-  binname: crypto/gnupg
-  visiblename: gnupg
-  version: 2.5.21
-  origversion: null
-  status: legacy
-  summary: GNU Privacy Guard
-  categories:
-    - Applications/System Utilities
 - repo: aerynos
   srcname: gnupg
   visiblename: gnupg
@@ -368,19 +372,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: kaos
-  subrepo: core
-  srcname: gnupg
-  binname: gnupg
-  visiblename: gnupg
-  version: 2.5.25
-  origversion: 2.5.25-1
-  status: newest
-  summary: GNU Privacy Guard 2 - a PGP replacement tool
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - GPL
 - repo: alpine_3_21
   subrepo: main
   srcname: gnupg
@@ -563,6 +554,20 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
+- repo: cygwin
+  srcname: gnupg2
+  binname: gnupg2
+  visiblename: gnupg2
+  version: 2.5.24
+  origversion: 2.5.24-1
+  status: outdated
+  summary: GNU tool for secure communication and data storage
+  maintainers:
+    - marco.atzeri@cygwin
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - Utils
 - repo: alpine_3_22
   subrepo: main
   srcname: gnupg
@@ -654,15 +659,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: kiss_community
-  subrepo: community
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.5.21
-  origversion: null
-  status: outdated
-  maintainers:
-    - prathamin@proton.me
 - repo: alpine_3_23
   subrepo: main
   srcname: gnupg
@@ -936,17 +932,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: openindiana
-  subrepo: hipster
-  srcname: gnupg
-  binname: crypto/gnupg
-  visiblename: gnupg
-  version: 2.5.22
-  origversion: null
-  status: legacy
-  summary: GNU Privacy Guard
-  categories:
-    - Applications/System Utilities
 - repo: alpine_3_24
   subrepo: main
   srcname: gnupg
@@ -1426,7 +1411,7 @@
   binname: gnupg
   visiblename: gnupg
   version: 2.5.24
-  origversion: null
+  origversion: 2.5.24-1
   status: outdated
   summary: Complete and free implementation of the OpenGPG standard
   maintainers:
@@ -1570,20 +1555,6 @@
     - tbier@posteo.de
 - repo: cygwin
   srcname: gnupg2
-  binname: gnupg2
-  visiblename: gnupg2
-  version: 2.5.24
-  origversion: 2.5.24-1
-  status: outdated
-  summary: GNU tool for secure communication and data storage
-  maintainers:
-    - marco.atzeri@cygwin
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Utils
-- repo: cygwin
-  srcname: gnupg2
   binname: gnupg2-debuginfo
   visiblename: gnupg2-debuginfo
   version: 2.5.24
@@ -1596,17 +1567,6 @@
     - GPL-3.0-only
   categories:
     - Debug
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: gnupg
-  binname: gnupg
-  visiblename: gnupg
-  version: 2.4.9
-  origversion: 2.4.9-3
-  status: outdated
-  summary: Complete and free implementation of the OpenPGP standard
-  licenses:
-    - spdx:GPL-3.0-or-later
 - repo: debian_14
   subrepo: forky/main
   srcname: gnupg2
@@ -1731,6 +1691,39 @@
   visiblename: gnupg2
   version: 2.4.9
   origversion: 2.4.9-9
+  status: outdated
+  maintainers:
+    - pkg-gnupg-maint@lists.alioth.debian.org
+    - ametzler@debian.org
+    - dkg@fifthhorseman.net
+    - eric@debian.org
+  categories:
+    - oldlibs
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: gnupg2
+  binnames:
+    - gpgconf
+    - gnupg-agent
+    - gpg-agent
+    - gpg-wks-server
+    - gpg-wks-client
+    - scdaemon
+    - gpgsm
+    - gpg
+    - gnupg
+    - gnupg2
+    - gpgv
+    - dirmngr
+    - tpm2daemon
+    - gpgv-udeb
+    - gpgv-static
+    - gpgv-win32
+    - gnupg-l10n
+    - gnupg-utils
+  visiblename: gnupg2
+  version: 2.4.9
+  origversion: 2.4.9-10
   status: outdated
   maintainers:
     - pkg-gnupg-maint@lists.alioth.debian.org
@@ -1763,7 +1756,7 @@
     - gnupg-utils
   visiblename: gnupg2
   version: 2.4.9
-  origversion: 2.4.9-9
+  origversion: 2.4.9-10
   status: outdated
   maintainers:
     - pkg-gnupg-maint@lists.alioth.debian.org
@@ -1772,6 +1765,14 @@
     - eric@debian.org
   categories:
     - oldlibs
+- repo: distri
+  srcname: gnupg
+  binname: gnupg
+  visiblename: gnupg
+  version: 2.2.20
+  origversion: 2.2.20-7
+  status: outdated
+  vulnerable: true
 - repo: exherbo
   subrepo: arbor
   srcname: app-crypt/gnupg
@@ -1883,6 +1884,16 @@
     - CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT
   categories:
     - Unspecified
+- repo: msys2_clang64
+  srcname: mingw-w64-gnupg
+  binname: mingw-w64-clang-x86_64-gnupg
+  visiblename: mingw-w64-clang-x86_64-gnupg
+  version: 2.4.9
+  origversion: 2.4.9-2
+  status: outdated
+  summary: GNU Privacy Guard - a PGP replacement tool (mingw-w64)
+  licenses:
+    - spdx:GPL-3.0-or-later
 - repo: fedora_45
   subrepo: release
   srcname: gnupg2
@@ -1907,17 +1918,6 @@
     - CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT
   categories:
     - Unspecified
-- repo: openindiana
-  subrepo: hipster
-  srcname: gnupg
-  binname: crypto/gnupg
-  visiblename: gnupg
-  version: 2.5.20
-  origversion: null
-  status: legacy
-  summary: GNU Privacy Guard
-  categories:
-    - Applications/System Utilities
 - repo: fedora_rawhide
   subrepo: development
   srcname: gnupg2
@@ -2092,7 +2092,7 @@
     - gnupg-utils
   visiblename: gnupg2
   version: 2.4.9
-  origversion: 2.4.9-8
+  origversion: 2.4.9-9
   status: outdated
   maintainers:
     - pkg-gnupg-maint@lists.alioth.debian.org
@@ -2101,6 +2101,28 @@
     - eric@debian.org
   categories:
     - oldlibs
+- repo: kaos
+  subrepo: core
+  srcname: gnupg
+  binname: gnupg
+  visiblename: gnupg
+  version: 2.5.25
+  origversion: 2.5.25-1
+  status: newest
+  summary: GNU Privacy Guard 2 - a PGP replacement tool
+  maintainers:
+    - demm@kaosx.us
+  licenses:
+    - GPL
+- repo: kiss_community
+  subrepo: community
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.5.21
+  origversion: null
+  status: outdated
+  maintainers:
+    - prathamin@proton.me
 - repo: liguros_develop
   srcname: app-crypt/gnupg
   visiblename: app-crypt/gnupg
@@ -2196,9 +2218,9 @@
   srcname: mail/gnupg2
   binname: gnupg2
   visiblename: gnupg2
-  version: 2.5.21
+  version: 2.5.25
   origversion: null
-  status: outdated
+  status: newest
   summary: GNU Privacy Guard
   maintainers:
     - jann@macports
@@ -2297,16 +2319,6 @@
     - LGPL-3.0-or-later OR GPL-2.0-or-later
     - MIT
     - Unicode-TOU
-- repo: msys2_clang64
-  srcname: mingw-w64-gnupg
-  binname: mingw-w64-clang-x86_64-gnupg
-  visiblename: mingw-w64-clang-x86_64-gnupg
-  version: 2.4.9
-  origversion: 2.4.9-2
-  status: outdated
-  summary: GNU Privacy Guard - a PGP replacement tool (mingw-w64)
-  licenses:
-    - spdx:GPL-3.0-or-later
 - repo: msys2_clangarm64
   srcname: mingw-w64-gnupg
   binname: mingw-w64-clang-aarch64-gnupg
@@ -2317,15 +2329,15 @@
   summary: GNU Privacy Guard - a PGP replacement tool (mingw-w64)
   licenses:
     - spdx:GPL-3.0-or-later
-- repo: msys2_mingw
+- repo: msys2_msys2
   subrepo: x86_64
-  srcname: mingw-w64-gnupg
-  binname: mingw-w64-x86_64-gnupg
-  visiblename: mingw-w64-x86_64-gnupg
+  srcname: gnupg
+  binname: gnupg
+  visiblename: gnupg
   version: 2.4.9
-  origversion: 2.4.9-2
+  origversion: 2.4.9-3
   status: outdated
-  summary: GNU Privacy Guard - a PGP replacement tool (mingw-w64)
+  summary: Complete and free implementation of the OpenPGP standard
   licenses:
     - spdx:GPL-3.0-or-later
 - repo: msys2_ucrt64
@@ -2407,6 +2419,28 @@
     - pyrox@pyrox.dev
   licenses:
     - GPL-3.0-or-later
+- repo: openindiana
+  subrepo: hipster
+  srcname: gnupg
+  binname: crypto/gnupg
+  visiblename: gnupg
+  version: 2.5.21
+  origversion: null
+  status: legacy
+  summary: GNU Privacy Guard
+  categories:
+    - Applications/System Utilities
+- repo: openindiana
+  subrepo: hipster
+  srcname: gnupg
+  binname: crypto/gnupg
+  visiblename: gnupg
+  version: 2.5.22
+  origversion: null
+  status: legacy
+  summary: GNU Privacy Guard
+  categories:
+    - Applications/System Utilities
 - repo: nix_stable_26_05
   srcname: gnupg24
   visiblename: gnupg
@@ -2437,6 +2471,17 @@
     - pyrox@pyrox.dev
   licenses:
     - GPL-3.0-or-later
+- repo: openindiana
+  subrepo: hipster
+  srcname: gnupg
+  binname: crypto/gnupg
+  visiblename: gnupg
+  version: 2.5.19
+  origversion: null
+  status: legacy
+  summary: GNU Privacy Guard
+  categories:
+    - Applications/System Utilities
 - repo: nix_stable_26_11
   srcname: gnupg1
   visiblename: gnupg1compat
@@ -2527,6 +2572,17 @@
     - pyrox@pyrox.dev
   licenses:
     - GPL-3.0-or-later
+- repo: openindiana
+  subrepo: hipster
+  srcname: gnupg
+  binname: crypto/gnupg
+  visiblename: gnupg
+  version: 2.5.24
+  origversion: null
+  status: legacy
+  summary: GNU Privacy Guard
+  categories:
+    - Applications/System Utilities
 - repo: nix_unstable
   srcname: gnupgMinimal
   visiblename: gnupg
@@ -2570,56 +2626,6 @@
     - jca@wxcvbn.org
   categories:
     - security
-- repo: openmandriva_rolling
-  subrepo: main/release
-  srcname: gnupg
-  binnames:
-    - gnupg
-    - gnupg-doc
-  visiblename: gnupg
-  version: 2.5.24
-  origversion: 2.5.24-1
-  status: outdated
-  summary: GNU privacy guard - a free PGP replacement
-  maintainers:
-    - bero@lindev.ch
-  licenses:
-    - GPLv3
-  categories:
-    - File tools
-- repo: openindiana
-  subrepo: hipster
-  srcname: gnupg
-  binname: crypto/gnupg
-  visiblename: gnupg
-  version: 2.5.19
-  origversion: null
-  status: legacy
-  summary: GNU Privacy Guard
-  categories:
-    - Applications/System Utilities
-- repo: openindiana
-  subrepo: hipster
-  srcname: gnupg
-  binname: crypto/gnupg
-  visiblename: gnupg
-  version: 2.5.24
-  origversion: null
-  status: legacy
-  summary: GNU Privacy Guard
-  categories:
-    - Applications/System Utilities
-- repo: openindiana
-  subrepo: hipster
-  srcname: gnupg
-  binname: crypto/gnupg
-  visiblename: gnupg
-  version: 2.5.25
-  origversion: null
-  status: newest
-  summary: GNU Privacy Guard
-  categories:
-    - Applications/System Utilities
 - repo: openkylin_3_0
   subrepo: huanghe/main
   srcname: gnupg2
@@ -2702,6 +2708,23 @@
     - GPL
   categories:
     - Applications/Security
+- repo: openmandriva_rolling
+  subrepo: main/release
+  srcname: gnupg
+  binnames:
+    - gnupg
+    - gnupg-doc
+  visiblename: gnupg
+  version: 2.5.24
+  origversion: 2.5.24-1
+  status: outdated
+  summary: GNU privacy guard - a free PGP replacement
+  maintainers:
+    - bero@lindev.ch
+  licenses:
+    - GPLv3
+  categories:
+    - File tools
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: gnupg
@@ -2730,14 +2753,23 @@
     - gpg2-tpm
     - gpg2-lang
   visiblename: gpg2
-  version: 2.5.24
-  origversion: 2.5.24-2.1
-  status: outdated
+  version: 2.5.25
+  origversion: 2.5.25-1.1
+  status: newest
   summary: File encryption, decryption, signature creation and verification utility
   licenses:
     - GPL-3.0-or-later
   categories:
     - Productivity/Networking/Security
+- repo: scoop
+  subrepo: main
+  binname: gpg
+  visiblename: gpg
+  version: 2.5.24
+  origversion: null
+  status: outdated
+  licenses:
+    - GPL-3.0-or-later
 - repo: pisi_main
   subrepo: main
   srcname: util/crypt/gnupg
@@ -2802,6 +2834,13 @@
   status: outdated
   licenses:
     - GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND Spencer-86 AND BSD-2-Clause-Views AND Unicode-DFS-2016
+- repo: pld
+  srcname: gnupg
+  visiblename: gnupg
+  version: 1.4.23
+  origversion: 1.4.23-6
+  status: legacy
+  vulnerable: true
 - repo: raspbian_testing
   subrepo: main
   srcname: gnupg2
@@ -2835,13 +2874,6 @@
     - eric@debian.org
   categories:
     - oldlibs
-- repo: pld
-  srcname: gnupg
-  visiblename: gnupg
-  version: 1.4.23
-  origversion: 1.4.23-6
-  status: legacy
-  vulnerable: true
 - repo: ravenports
   srcname: gnupg
   binname: gnupg
@@ -2854,15 +2886,6 @@
     - fallback-mnt-ravenports@repology
   categories:
     - security
-- repo: scoop
-  subrepo: main
-  binname: gpg
-  visiblename: gpg
-  version: 2.5.24
-  origversion: null
-  status: outdated
-  licenses:
-    - GPL-3.0-or-later
 - repo: scoop
   subrepo: main
   binname: gnupg
@@ -2956,9 +2979,9 @@
   srcname: bin/gnupg
   binname: bin/gnupg
   visiblename: bin/gnupg
-  version: 2.5.24
+  version: 2.5.25
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -2996,6 +3019,19 @@
   summary: Implementation of the OpenPGP standard for encrypting and signing data and communication
   maintainers:
     - termux@github
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: gnupg
+  binname: gnupg2-scdaemon
+  visiblename: gnupg2-scdaemon
+  version: 2.5.24
+  origversion: 2.5.24_1
+  status: outdated
+  summary: GNU Privacy Guard (2.x) - smartcard daemon
+  maintainers:
+    - orphan@voidlinux.org
+  licenses:
+    - GPL-3.0-or-later
 - repo: ubuntu_26_10
   subrepo: stonking/main
   srcname: gnupg2
@@ -3060,6 +3096,30 @@
     - eric@debian.org
   categories:
     - utils
+- repo: vaur
+  srcname: gnupg-git
+  binname: gnupg-git
+  visiblename: gnupg-git
+  version: 2.3.2.beta105_r9343.g25ae80b8e
+  origversion: 2.3.2.beta105_r9343.g25ae80b8e-2
+  status: rolling
+  summary: Complete and free implementation of the OpenPGP standard
+  maintainers:
+    - islandc0der@aur
+  licenses:
+    - GPL
+- repo: vaur
+  srcname: gnupg-largekeys
+  binname: gnupg-largekeys
+  visiblename: gnupg-largekeys
+  version: 2.5.24
+  origversion: 2.5.24-1
+  status: outdated
+  summary: Complete and free implementation of the OpenPGP standard
+  maintainers:
+    - xgjmibzr@aur
+  licenses:
+    - GPL
 - repo: void_x86_64
   subrepo: x86_64
   srcname: gnupg
@@ -3086,19 +3146,6 @@
     - orphan@voidlinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: gnupg
-  binname: gnupg2-scdaemon
-  visiblename: gnupg2-scdaemon
-  version: 2.5.24
-  origversion: 2.5.24_1
-  status: outdated
-  summary: GNU Privacy Guard (2.x) - smartcard daemon
-  maintainers:
-    - orphan@voidlinux.org
-  licenses:
-    - GPL-3.0-or-later
 - repo: vylen
   subrepo: extra
   srcname: gnupg
@@ -3109,13 +3156,27 @@
   summary: Complete and free implementation of the OpenPGP standard
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q223204
-  visiblename: GNU Privacy Guard
-  version: 2.5.25
-  origversion: null
-  status: newest
-  summary: complete implementation of the OpenPGP and S/MIME standards
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.14
+  origversion: 2.0.14-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.15
+  origversion: 2.0.15-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.15
+  origversion: 2.0.15-2
+  status: legacy
+  vulnerable: true
 - repo: aix_osp
   srcname: gnupg2
   visiblename: gnupg2
@@ -3130,118 +3191,6 @@
   origversion: 2.0.17-1
   status: legacy
   vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.18
-  origversion: 2.0.18-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.19
-  origversion: 2.0.19-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.20
-  origversion: 2.0.20-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg
-  visiblename: gnupg
-  version: 1.4.8
-  origversion: 1.4.8-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg
-  visiblename: gnupg
-  version: 1.4.9
-  origversion: 1.4.9-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.11
-  origversion: 2.0.11-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.12
-  origversion: 2.0.12-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.13
-  origversion: 2.0.13-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.14
-  origversion: 2.0.14-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.15
-  origversion: 2.0.15-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.21
-  origversion: 2.0.21-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.23
-  origversion: 2.0.23-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.24
-  origversion: 2.0.24-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.25
-  origversion: 2.0.25-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.26
-  origversion: 2.0.26-1
-  status: outdated
-  vulnerable: true
-- repo: aix_osp
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.9
-  origversion: 2.0.9-1
-  status: legacy
-  vulnerable: true
 - repo: amazon_1
   subrepo: main
   srcname: gnupg2
@@ -3254,21 +3203,6 @@
     - GPLv3+
   categories:
     - Applications/System
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.2.20
-  origversion: 2.2.20-4.el8_10
-  status: outdated
-  summary: Utility for secure communication and data storage
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - GPLv3+
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: amazon_1
   subrepo: updates
@@ -3361,15 +3295,17 @@
   categories:
     - Applications/System
   vulnerable: true
-- repo: slackware64_15_0
-  subrepo: patches
-  binname: gnupg2
+- repo: amazon_2
+  srcname: gnupg2
   visiblename: gnupg2
-  version: 2.2.52
-  origversion: null
+  version: 2.0.22
+  origversion: 2.0.22-4.amzn2
   status: outdated
-  maintainers:
-    - volkerdi@slackware.com
+  summary: Utility for secure communication and data storage
+  licenses:
+    - GPLv3+
+  categories:
+    - Applications/System
   vulnerable: true
 - repo: amazon_2
   srcname: gnupg2
@@ -3383,13 +3319,6 @@
   categories:
     - Applications/System
   vulnerable: true
-- repo: aix_osp
-  srcname: gnupg
-  visiblename: gnupg
-  version: 1.4.21
-  origversion: 1.4.21-1
-  status: legacy
-  vulnerable: true
 - repo: amazon_2
   srcname: gnupg2
   visiblename: gnupg2
@@ -3402,18 +3331,170 @@
   categories:
     - Applications/System
   vulnerable: true
-- repo: aix_osp
-  srcname: gnupg
-  visiblename: gnupg
-  version: 1.4.22
-  origversion: 1.4.22-1
+- repo: amazon_2
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.22
+  origversion: 2.0.22-5.amzn2.0.4
   status: outdated
+  summary: Utility for secure communication and data storage
+  licenses:
+    - GPLv3+
+  categories:
+    - Applications/System
+  vulnerable: true
+- repo: amazon_2
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.22
+  origversion: 2.0.22-5.amzn2.0.5
+  status: outdated
+  summary: Utility for secure communication and data storage
+  licenses:
+    - GPLv3+
+  categories:
+    - Applications/System
+  vulnerable: true
+- repo: amazon_2
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.22
+  origversion: 2.0.22-5.amzn2.0.6
+  status: outdated
+  summary: Utility for secure communication and data storage
+  licenses:
+    - GPLv3+
+  categories:
+    - Applications/System
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.2.20
+  origversion: 2.2.20-4.el8_10
+  status: outdated
+  summary: Utility for secure communication and data storage
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - GPLv3+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: kiss_community
+  subrepo: community
+  srcname: gnupg1
+  visiblename: gnupg1
+  version: 1.4.23
+  origversion: null
+  status: legacy
+  maintainers:
+    - e817509a-8ee9-4332-b0ad-3a6bdf9ab63f@aleeas.com
   vulnerable: true
 - repo: aix_osp
   srcname: gnupg
   visiblename: gnupg
   version: 1.4.7
   origversion: 1.4.7-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg
+  visiblename: gnupg
+  version: 1.4.8
+  origversion: 1.4.8-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg
+  visiblename: gnupg
+  version: 1.4.9
+  origversion: 1.4.9-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.11
+  origversion: 2.0.11-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.12
+  origversion: 2.0.12-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.13
+  origversion: 2.0.13-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.18
+  origversion: 2.0.18-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.19
+  origversion: 2.0.19-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.20
+  origversion: 2.0.20-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.21
+  origversion: 2.0.21-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.22
+  origversion: 2.0.22-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.23
+  origversion: 2.0.23-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.25
+  origversion: 2.0.25-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.26
+  origversion: 2.0.26-1
+  status: outdated
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.0.9
+  origversion: 2.0.9-1
   status: legacy
   vulnerable: true
 - repo: almalinux_8
@@ -3430,18 +3511,6 @@
     - GPLv3+
   categories:
     - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.22
-  origversion: 2.0.22-4.amzn2
-  status: outdated
-  summary: Utility for secure communication and data storage
-  licenses:
-    - GPLv3+
-  categories:
-    - Applications/System
   vulnerable: true
 - repo: adelie_current
   subrepo: user
@@ -3589,6 +3658,20 @@
   version: 1.4.20
   origversion: 1.4.20-1
   status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg
+  visiblename: gnupg
+  version: 1.4.21
+  origversion: 1.4.21-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: gnupg
+  visiblename: gnupg
+  version: 1.4.22
+  origversion: 1.4.22-1
+  status: outdated
   vulnerable: true
 - repo: almalinux_9
   subrepo: BaseOS
@@ -3938,18 +4021,6 @@
   licenses:
     - GPL-3.0-or-later
   vulnerable: true
-- repo: amazon_2
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.22
-  origversion: 2.0.22-5.amzn2.0.4
-  status: outdated
-  summary: Utility for secure communication and data storage
-  licenses:
-    - GPLv3+
-  categories:
-    - Applications/System
-  vulnerable: true
 - repo: alpine_3_19
   subrepo: main
   srcname: gnupg
@@ -4034,6 +4105,19 @@
   licenses:
     - GPL-3.0-or-later
   vulnerable: true
+- repo: cygwin
+  srcname: gnupg
+  binname: gnupg-debuginfo
+  visiblename: gnupg-debuginfo
+  version: 1.4.23
+  origversion: 1.4.23-1
+  status: legacy
+  summary: GNU\'s tool for secure communication and data storage
+  maintainers:
+    - marco.atzeri@cygwin
+  categories:
+    - Debug
+  vulnerable: true
 - repo: altsisyphus
   srcname: gnupg
   binnames:
@@ -4084,30 +4168,6 @@
     - GPLv3+ with exceptions
   categories:
     - File tools
-  vulnerable: true
-- repo: amazon_2
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.22
-  origversion: 2.0.22-5.amzn2.0.5
-  status: outdated
-  summary: Utility for secure communication and data storage
-  licenses:
-    - GPLv3+
-  categories:
-    - Applications/System
-  vulnerable: true
-- repo: amazon_2
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.0.22
-  origversion: 2.0.22-5.amzn2.0.6
-  status: outdated
-  summary: Utility for secure communication and data storage
-  licenses:
-    - GPLv3+
-  categories:
-    - Applications/System
   vulnerable: true
 - repo: apertis_v2023
   subrepo: v2023/development
@@ -4231,6 +4291,29 @@
     - ametzler@debian.org
     - dkg@fifthhorseman.net
     - eric@debian.org
+  vulnerable: true
+- repo: chromebrew
+  srcname: gnupg
+  visiblename: gnupg
+  version: 2.5.13
+  origversion: null
+  status: outdated
+  summary: GnuPG is a complete and free implementation of the OpenPGP standard as defined by RFC4880 (also known as PGP).
+  licenses:
+    - GPL-2
+  vulnerable: true
+- repo: cygwin
+  srcname: gnupg
+  binname: gnupg
+  visiblename: gnupg
+  version: 1.4.23
+  origversion: 1.4.23-1
+  status: legacy
+  summary: GNU\'s tool for secure communication and data storage
+  maintainers:
+    - marco.atzeri@cygwin
+  categories:
+    - Utils
   vulnerable: true
 - repo: apertis_v2027
   subrepo: v2027dev1/development
@@ -4449,34 +4532,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: gnupg2
-  binnames:
-    - gnupg2
-    - gnupg2-smime
-    - gnupg2-debuginfo
-    - gnupg2-debugsource
-  visiblename: gnupg2
-  version: 2.3.3
-  origversion: 2.3.3-4.el9
-  status: outdated
-  summary: Utility for secure communication and data storage
-  licenses:
-    - GPLv3+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: gnupg
-  visiblename: gnupg
-  version: 1.4.23
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
 - repo: centos_stream_10
   subrepo: BaseOS
   srcname: gnupg2
@@ -4585,76 +4640,6 @@
   status: outdated
   summary: GnuPG is a complete and free implementation of the OpenPGP standard as defined by RFC4880 (also known as PGP)
   vulnerable: true
-- repo: chromebrew
-  srcname: gnupg
-  visiblename: gnupg
-  version: 2.5.13
-  origversion: null
-  status: outdated
-  summary: GnuPG is a complete and free implementation of the OpenPGP standard as defined by RFC4880 (also known as PGP).
-  licenses:
-    - GPL-2
-  vulnerable: true
-- repo: cygwin
-  srcname: gnupg
-  binname: gnupg
-  visiblename: gnupg
-  version: 1.4.23
-  origversion: 1.4.23-1
-  status: legacy
-  summary: GNU\'s tool for secure communication and data storage
-  maintainers:
-    - marco.atzeri@cygwin
-  categories:
-    - Utils
-  vulnerable: true
-- repo: cygwin
-  srcname: gnupg
-  binname: gnupg-debuginfo
-  visiblename: gnupg-debuginfo
-  version: 1.4.23
-  origversion: 1.4.23-1
-  status: legacy
-  summary: GNU\'s tool for secure communication and data storage
-  maintainers:
-    - marco.atzeri@cygwin
-  categories:
-    - Debug
-  vulnerable: true
-- repo: debian_11
-  subrepo: bullseye-security/main
-  srcname: gnupg2
-  binnames:
-    - gpgconf
-    - gnupg-agent
-    - gpg-agent
-    - gpg-wks-server
-    - gpg-wks-client
-    - scdaemon
-    - gpgsm
-    - gpg
-    - gnupg
-    - gnupg2
-    - gpgv
-    - gpgv2
-    - dirmngr
-    - gpgv-udeb
-    - gpgv-static
-    - gpgv-win32
-    - gnupg-l10n
-    - gnupg-utils
-  visiblename: gnupg2
-  version: 2.2.27
-  origversion: 2.2.27-2+deb11u3
-  status: outdated
-  maintainers:
-    - pkg-gnupg-maint@lists.alioth.debian.org
-    - debian.axhn@manchmal.in-ulm.de
-    - dkg@fifthhorseman.net
-    - eric@debian.org
-  categories:
-    - oldlibs
-  vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
   srcname: gnupg1
@@ -4699,6 +4684,40 @@
   visiblename: gnupg2
   version: 2.2.27
   origversion: 2.2.27-2+deb11u2
+  status: outdated
+  maintainers:
+    - pkg-gnupg-maint@lists.alioth.debian.org
+    - debian.axhn@manchmal.in-ulm.de
+    - dkg@fifthhorseman.net
+    - eric@debian.org
+  categories:
+    - oldlibs
+  vulnerable: true
+- repo: debian_11
+  subrepo: bullseye-security/main
+  srcname: gnupg2
+  binnames:
+    - gpgconf
+    - gnupg-agent
+    - gpg-agent
+    - gpg-wks-server
+    - gpg-wks-client
+    - scdaemon
+    - gpgsm
+    - gpg
+    - gnupg
+    - gnupg2
+    - gpgv
+    - gpgv2
+    - dirmngr
+    - gpgv-udeb
+    - gpgv-static
+    - gpgv-win32
+    - gnupg-l10n
+    - gnupg-utils
+  visiblename: gnupg2
+  version: 2.2.27
+  origversion: 2.2.27-2+deb11u3
   status: outdated
   maintainers:
     - pkg-gnupg-maint@lists.alioth.debian.org
@@ -4779,20 +4798,6 @@
   categories:
     - misc
   vulnerable: true
-- repo: liguros_stable
-  srcname: app-crypt/gnupg
-  visiblename: app-crypt/gnupg
-  version: 2.2.45
-  origversion: 2.2.45-r1
-  status: legacy
-  summary: The GNU Privacy Guard, a GPL OpenPGP implementation
-  maintainers:
-    - base-system@gentoo.org
-  licenses:
-    - GPL-3+
-  categories:
-    - app-crypt
-  vulnerable: true
 - repo: debian_13
   subrepo: trixie/main
   srcname: gnupg2
@@ -4846,37 +4851,6 @@
   categories:
     - misc
   vulnerable: true
-- repo: deepin_25
-  subrepo: main
-  srcname: gnupg2
-  binnames:
-    - gpgconf
-    - gnupg-agent
-    - gpg-agent
-    - gpg-wks-server
-    - gpg-wks-client
-    - scdaemon
-    - gpgsm
-    - gpg
-    - gnupg
-    - gnupg2
-    - gpgv
-    - dirmngr
-    - keyboxd
-    - gpgv-udeb
-    - gpgv-static
-    - gpgv-win32
-    - gnupg-l10n
-    - gnupg-utils
-  visiblename: gnupg2
-  version: 2.4.5
-  origversion: 2.4.5-2deepin6
-  status: outdated
-  maintainers:
-    - pkg-gnupg-maint@lists.alioth.debian.org
-    - dkg@fifthhorseman.net
-    - eric@debian.org
-  vulnerable: true
 - repo: debian_14
   subrepo: forky/main
   srcname: gnupg2
@@ -4963,6 +4937,24 @@
     - eric@debian.org
   categories:
     - oldlibs
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: gnupg2
+  binnames:
+    - gnupg2
+    - gnupg2-smime
+    - gnupg2-debuginfo
+    - gnupg2-debugsource
+  visiblename: gnupg2
+  version: 2.3.3
+  origversion: 2.3.3-4.el9
+  status: outdated
+  summary: Utility for secure communication and data storage
+  licenses:
+    - GPLv3+
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: deepin_23
   subrepo: main
@@ -5035,6 +5027,50 @@
   categories:
     - utils
   vulnerable: true
+- repo: nix_stable_24_05
+  srcname: gnupg22
+  visiblename: gnupg
+  version: 2.2.41
+  origversion: null
+  status: legacy
+  summary: LTS release of the GNU Privacy Guard, a GPL OpenPGP implementation
+  maintainers:
+    - fpletz@fnordicwalking.de
+    - rahul@gopinath.org
+  licenses:
+    - GPL-3.0-or-later
+  vulnerable: true
+- repo: deepin_25
+  subrepo: main
+  srcname: gnupg2
+  binnames:
+    - gpgconf
+    - gnupg-agent
+    - gpg-agent
+    - gpg-wks-server
+    - gpg-wks-client
+    - scdaemon
+    - gpgsm
+    - gpg
+    - gnupg
+    - gnupg2
+    - gpgv
+    - dirmngr
+    - keyboxd
+    - gpgv-udeb
+    - gpgv-static
+    - gpgv-win32
+    - gnupg-l10n
+    - gnupg-utils
+  visiblename: gnupg2
+  version: 2.4.5
+  origversion: 2.4.5-2deepin6
+  status: outdated
+  maintainers:
+    - pkg-gnupg-maint@lists.alioth.debian.org
+    - dkg@fifthhorseman.net
+    - eric@debian.org
+  vulnerable: true
 - repo: devuan_4_0
   subrepo: chimaera/main
   srcname: gnupg1
@@ -5053,6 +5089,18 @@
     - eric@debian.org
   categories:
     - misc
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: gnupg1orig
+  visiblename: gnupg
+  version: 1.4.23
+  origversion: null
+  status: legacy
+  summary: Classic (1.4) release of the GNU Privacy Guard, a GPL OpenPGP implementation
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-or-later
   vulnerable: true
 - repo: devuan_4_0
   subrepo: chimaera/main
@@ -5106,14 +5154,6 @@
     - eric@debian.org
   categories:
     - misc
-  vulnerable: true
-- repo: distri
-  srcname: gnupg
-  binname: gnupg
-  visiblename: gnupg
-  version: 2.2.20
-  origversion: 2.2.20-7
-  status: outdated
   vulnerable: true
 - repo: epel_7
   srcname: gnupg1
@@ -5339,30 +5379,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: kiss_community
-  subrepo: community
-  srcname: gnupg1
-  visiblename: gnupg1
-  version: 1.4.23
-  origversion: null
-  status: legacy
-  maintainers:
-    - e817509a-8ee9-4332-b0ad-3a6bdf9ab63f@aleeas.com
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-crypt/gnupg
-  visiblename: app-crypt/gnupg
-  version: 2.4.7
-  origversion: 2.4.7-r1
-  status: legacy
-  summary: The GNU Privacy Guard, a GPL OpenPGP implementation
-  maintainers:
-    - base-system@gentoo.org
-  licenses:
-    - GPL-3+
-  categories:
-    - app-crypt
-  vulnerable: true
 - repo: freebsd
   srcname: security/gnupg1
   binname: gnupg1
@@ -5493,15 +5509,33 @@
   categories:
     - misc
   vulnerable: true
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: gnupg
-  visiblename: gnupg
-  version: 1.4.23
-  origversion: null
+- repo: liguros_stable
+  srcname: app-crypt/gnupg
+  visiblename: app-crypt/gnupg
+  version: 2.4.7
+  origversion: 2.4.7-r1
   status: legacy
+  summary: The GNU Privacy Guard, a GPL OpenPGP implementation
   maintainers:
-    - volkerdi@slackware.com
+    - base-system@gentoo.org
+  licenses:
+    - GPL-3+
+  categories:
+    - app-crypt
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-crypt/gnupg
+  visiblename: app-crypt/gnupg
+  version: 2.2.45
+  origversion: 2.2.45-r1
+  status: legacy
+  summary: The GNU Privacy Guard, a GPL OpenPGP implementation
+  maintainers:
+    - base-system@gentoo.org
+  licenses:
+    - GPL-3+
+  categories:
+    - app-crypt
   vulnerable: true
 - repo: liguros_stable
   srcname: app-crypt/gnupg
@@ -5573,31 +5607,6 @@
   licenses:
     - GPL-3.0-or-later
   vulnerable: true
-- repo: nix_stable_24_05
-  srcname: gnupg1orig
-  visiblename: gnupg
-  version: 1.4.23
-  origversion: null
-  status: legacy
-  summary: Classic (1.4) release of the GNU Privacy Guard, a GPL OpenPGP implementation
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-3.0-or-later
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: gnupg22
-  visiblename: gnupg
-  version: 2.2.41
-  origversion: null
-  status: legacy
-  summary: LTS release of the GNU Privacy Guard, a GPL OpenPGP implementation
-  maintainers:
-    - fpletz@fnordicwalking.de
-    - rahul@gopinath.org
-  licenses:
-    - GPL-3.0-or-later
-  vulnerable: true
 - repo: nix_stable_24_11
   srcname: gnupg
   visiblename: gnupg
@@ -5673,24 +5682,6 @@
     - stig@stig.io
   licenses:
     - GPL-3.0-or-later
-  vulnerable: true
-- repo: openmandriva_6_0
-  subrepo: main/release
-  srcname: gnupg
-  binnames:
-    - gnupg
-    - gnupg-doc
-  visiblename: gnupg
-  version: 2.5.0
-  origversion: 2.5.0-1
-  status: outdated
-  summary: GNU privacy guard - a free PGP replacement
-  maintainers:
-    - bero+massbuild@lindev.ch
-  licenses:
-    - GPLv3
-  categories:
-    - File tools
   vulnerable: true
 - repo: openeuler_20_03_lts_sp3
   srcname: gnupg2
@@ -5783,16 +5774,6 @@
     - GPLv3+
   categories:
     - Unspecified
-  vulnerable: true
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: gnupg2
-  visiblename: gnupg2
-  version: 2.2.33
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
   vulnerable: true
 - repo: openeuler_24_09
   srcname: gnupg2
@@ -5963,18 +5944,23 @@
   categories:
     - utils
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: gpg2
-  visiblename: gpg2
-  version: 2.2.27
-  origversion: 2.2.27-150300.3.5.1
+- repo: openmandriva_6_0
+  subrepo: main/release
+  srcname: gnupg
+  binnames:
+    - gnupg
+    - gnupg-doc
+  visiblename: gnupg
+  version: 2.5.0
+  origversion: 2.5.0-1
   status: outdated
-  summary: File encryption, decryption, signature creation and verification utility
+  summary: GNU privacy guard - a free PGP replacement
+  maintainers:
+    - bero+massbuild@lindev.ch
   licenses:
-    - GPL-3.0-or-later
+    - GPLv3
   categories:
-    - Productivity/Networking/Security
+    - File tools
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
@@ -5989,12 +5975,22 @@
   categories:
     - Productivity/Networking/Security
   vulnerable: true
-- repo: opensuse_leap_15_6
+- repo: pclinuxos
+  srcname: gnupg2
+  visiblename: gnupg2
+  version: 2.4.4
+  origversion: 2.4.4-1pclos2024
+  status: outdated
+  summary: GNU privacy guard - a free PGP replacement
+  categories:
+    - File tools
+  vulnerable: true
+- repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: gpg2
   visiblename: gpg2
-  version: 2.4.4
-  origversion: 2.4.4-150600.1.4
+  version: 2.2.27
+  origversion: 2.2.27-150300.3.5.1
   status: outdated
   summary: File encryption, decryption, signature creation and verification utility
   licenses:
@@ -6034,6 +6030,19 @@
   visiblename: gpg2
   version: 2.4.4
   origversion: 2.4.4-150600.3.9.1
+  status: outdated
+  summary: File encryption, decryption, signature creation and verification utility
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Productivity/Networking/Security
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: gpg2
+  visiblename: gpg2
+  version: 2.4.4
+  origversion: 2.4.4-150600.1.4
   status: outdated
   summary: File encryption, decryption, signature creation and verification utility
   licenses:
@@ -6105,25 +6114,6 @@
     - fallback-mnt-openwrt@repology
   categories:
     - utils
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: gnupg1
-  binnames:
-    - gnupg1
-    - gpgv1
-    - gnupg1-l10n
-  visiblename: gnupg1
-  version: 1.4.23
-  origversion: 1.4.23-3
-  status: legacy
-  maintainers:
-    - pkg-gnupg-maint@lists.alioth.debian.org
-    - debian@pusling.com
-    - dkg@fifthhorseman.net
-    - eric@debian.org
-  categories:
-    - misc
   vulnerable: true
 - repo: openwrt_23_05_x86_64
   subrepo: packages
@@ -6330,7 +6320,7 @@
     - oldlibs
   vulnerable: true
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: gnupg1
   binnames:
     - gnupg1
@@ -6349,7 +6339,7 @@
     - misc
   vulnerable: true
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: gnupg2
   binnames:
     - gpgconf
@@ -6383,7 +6373,41 @@
     - utils
   vulnerable: true
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
+  srcname: gnupg1
+  binnames:
+    - gnupg1
+    - gpgv1
+    - gnupg1-l10n
+  visiblename: gnupg1
+  version: 1.4.23
+  origversion: 1.4.23-3
+  status: legacy
+  maintainers:
+    - pkg-gnupg-maint@lists.alioth.debian.org
+    - debian@pusling.com
+    - dkg@fifthhorseman.net
+    - eric@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: slitaz_i486
+  srcname: gnupg
+  binname: gnupg
+  visiblename: gnupg
+  version: 2.2.19
+  origversion: null
+  status: outdated
+  summary: Free implementation of the OpenPGP.
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - security
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: gnupg2
   binnames:
     - gpgconf
@@ -6422,16 +6446,6 @@
   version: 1.4.23
   origversion: 1.4.23-1pclos2018
   status: legacy
-  summary: GNU privacy guard - a free PGP replacement
-  categories:
-    - File tools
-  vulnerable: true
-- repo: pclinuxos
-  srcname: gnupg2
-  visiblename: gnupg2
-  version: 2.4.4
-  origversion: 2.4.4-1pclos2024
-  status: outdated
   summary: GNU privacy guard - a free PGP replacement
   categories:
     - File tools
@@ -6907,6 +6921,46 @@
   maintainers:
     - volkerdi@slackware.com
   vulnerable: true
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: gnupg
+  visiblename: gnupg
+  version: 1.4.23
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: gnupg2
+  visiblename: gnupg2
+  version: 2.2.33
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: gnupg2
+  visiblename: gnupg2
+  version: 2.2.52
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: gnupg
+  visiblename: gnupg
+  version: 1.4.23
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
 - repo: slackwarearm_15_0
   subrepo: slackware
   binname: gnupg
@@ -6936,21 +6990,6 @@
   status: outdated
   maintainers:
     - volkerdi@slackware.com
-  vulnerable: true
-- repo: slitaz_i486
-  srcname: gnupg
-  binname: gnupg
-  visiblename: gnupg
-  version: 2.2.19
-  origversion: null
-  status: outdated
-  summary: Free implementation of the OpenPGP.
-  maintainers:
-    - pankso@slitaz.org
-  licenses:
-    - GPL3
-  categories:
-    - security
   vulnerable: true
 - repo: slitaz_x86_64
   srcname: gnupg
@@ -6995,45 +7034,6 @@
     - Unspecified
   vulnerable: true
 - repo: ubuntu_14_04
-  subrepo: trusty/main
-  srcname: gnupg
-  binnames:
-    - gnupg
-    - gnupg-curl
-    - gpgv
-    - gnupg-udeb
-    - gpgv-udeb
-  visiblename: gnupg
-  version: 1.4.16
-  origversion: 1.4.16-1ubuntu2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - debian@pusling.com
-    - dleidert@debian.org
-    - thijs@debian.org
-  categories:
-    - utils
-  vulnerable: true
-- repo: ubuntu_14_04
-  subrepo: trusty/main
-  srcname: gnupg2
-  binnames:
-    - gnupg-agent
-    - scdaemon
-    - gpgsm
-    - gnupg2
-    - gpgv2
-  visiblename: gnupg2
-  version: 2.0.22
-  origversion: 2.0.22-3ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - utils
-  vulnerable: true
-- repo: ubuntu_14_04
   subrepo: trusty-updates/main
   srcname: gnupg
   binnames:
@@ -7072,30 +7072,29 @@
   categories:
     - utils
   vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/main
+- repo: ubuntu_14_04
+  subrepo: trusty/main
   srcname: gnupg
   binnames:
     - gnupg
     - gnupg-curl
     - gpgv
+    - gnupg-udeb
     - gpgv-udeb
-    - gnupg-dbg
   visiblename: gnupg
-  version: 1.4.20
-  origversion: 1.4.20-1ubuntu3
+  version: 1.4.16
+  origversion: 1.4.16-1ubuntu2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
     - debian@pusling.com
-    - dkg@fifthhorseman.net
-    - eric@debian.org
+    - dleidert@debian.org
     - thijs@debian.org
   categories:
     - utils
   vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/main
+- repo: ubuntu_14_04
+  subrepo: trusty/main
   srcname: gnupg2
   binnames:
     - gnupg-agent
@@ -7103,16 +7102,12 @@
     - gpgsm
     - gnupg2
     - gpgv2
-    - dirmngr
-    - gpgv-udeb
   visiblename: gnupg2
-  version: 2.1.11
-  origversion: 2.1.11-6ubuntu2
+  version: 2.0.22
+  origversion: 2.0.22-3ubuntu1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
-    - dkg@fifthhorseman.net
-    - eric@debian.org
   categories:
     - utils
   vulnerable: true
@@ -7152,6 +7147,50 @@
   visiblename: gnupg2
   version: 2.1.11
   origversion: 2.1.11-6ubuntu2.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - dkg@fifthhorseman.net
+    - eric@debian.org
+  categories:
+    - utils
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial/main
+  srcname: gnupg
+  binnames:
+    - gnupg
+    - gnupg-curl
+    - gpgv
+    - gpgv-udeb
+    - gnupg-dbg
+  visiblename: gnupg
+  version: 1.4.20
+  origversion: 1.4.20-1ubuntu3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - debian@pusling.com
+    - dkg@fifthhorseman.net
+    - eric@debian.org
+    - thijs@debian.org
+  categories:
+    - utils
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial/main
+  srcname: gnupg2
+  binnames:
+    - gnupg-agent
+    - scdaemon
+    - gpgsm
+    - gnupg2
+    - gpgv2
+    - dirmngr
+    - gpgv-udeb
+  visiblename: gnupg2
+  version: 2.1.11
+  origversion: 2.1.11-6ubuntu2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -7246,6 +7285,39 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_20_04
+  subrepo: focal-updates/main
+  srcname: gnupg2
+  binnames:
+    - gpgconf
+    - gnupg-agent
+    - gpg-agent
+    - gpg-wks-server
+    - gpg-wks-client
+    - scdaemon
+    - gpgsm
+    - gpg
+    - gnupg
+    - gnupg2
+    - gpgv
+    - gpgv2
+    - dirmngr
+    - gpgv-udeb
+    - gpgv-static
+    - gpgv-win32
+    - gnupg-l10n
+    - gnupg-utils
+  visiblename: gnupg2
+  version: 2.2.19
+  origversion: 2.2.19-3ubuntu2.5
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - dkg@fifthhorseman.net
+    - eric@debian.org
+  categories:
+    - utils
+  vulnerable: true
+- repo: ubuntu_20_04
   subrepo: focal/main
   srcname: gnupg2
   binnames:
@@ -7297,8 +7369,8 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal-updates/main
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/main
   srcname: gnupg2
   binnames:
     - gpgconf
@@ -7320,11 +7392,12 @@
     - gnupg-l10n
     - gnupg-utils
   visiblename: gnupg2
-  version: 2.2.19
-  origversion: 2.2.19-3ubuntu2.5
+  version: 2.2.27
+  origversion: 2.2.27-3ubuntu2.5
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - debian.axhn@manchmal.in-ulm.de
     - dkg@fifthhorseman.net
     - eric@debian.org
   categories:
@@ -7383,73 +7456,6 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_22_04
-  subrepo: jammy-updates/main
-  srcname: gnupg2
-  binnames:
-    - gpgconf
-    - gnupg-agent
-    - gpg-agent
-    - gpg-wks-server
-    - gpg-wks-client
-    - scdaemon
-    - gpgsm
-    - gpg
-    - gnupg
-    - gnupg2
-    - gpgv
-    - gpgv2
-    - dirmngr
-    - gpgv-udeb
-    - gpgv-static
-    - gpgv-win32
-    - gnupg-l10n
-    - gnupg-utils
-  visiblename: gnupg2
-  version: 2.2.27
-  origversion: 2.2.27-3ubuntu2.5
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - debian.axhn@manchmal.in-ulm.de
-    - dkg@fifthhorseman.net
-    - eric@debian.org
-  categories:
-    - utils
-  vulnerable: true
-- repo: ubuntu_24_04
-  subrepo: noble-updates/main
-  srcname: gnupg2
-  binnames:
-    - gpgconf
-    - gnupg-agent
-    - gpg-agent
-    - gpg-wks-server
-    - gpg-wks-client
-    - scdaemon
-    - gpgsm
-    - gpg
-    - gnupg
-    - gnupg2
-    - gpgv
-    - dirmngr
-    - keyboxd
-    - gpgv-udeb
-    - gpgv-static
-    - gpgv-win32
-    - gnupg-l10n
-    - gnupg-utils
-  visiblename: gnupg2
-  version: 2.4.4
-  origversion: 2.4.4-2ubuntu17.7
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - dkg@fifthhorseman.net
-    - eric@debian.org
-  categories:
-    - utils
-  vulnerable: true
 - repo: ubuntu_24_04
   subrepo: noble/main
   srcname: gnupg2
@@ -7501,6 +7507,39 @@
     - eric@debian.org
   categories:
     - universe/misc
+  vulnerable: true
+- repo: ubuntu_24_04
+  subrepo: noble-updates/main
+  srcname: gnupg2
+  binnames:
+    - gpgconf
+    - gnupg-agent
+    - gpg-agent
+    - gpg-wks-server
+    - gpg-wks-client
+    - scdaemon
+    - gpgsm
+    - gpg
+    - gnupg
+    - gnupg2
+    - gpgv
+    - dirmngr
+    - keyboxd
+    - gpgv-udeb
+    - gpgv-static
+    - gpgv-win32
+    - gnupg-l10n
+    - gnupg-utils
+  visiblename: gnupg2
+  version: 2.4.4
+  origversion: 2.4.4-2ubuntu17.7
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - dkg@fifthhorseman.net
+    - eric@debian.org
+  categories:
+    - utils
   vulnerable: true
 - repo: ubuntu_25_04
   subrepo: plucky/main
@@ -7792,6 +7831,20 @@
     - eric@debian.org
   categories:
     - universe/misc
+  vulnerable: true
+- repo: vaur
+  srcname: gnupg1
+  binname: gnupg1
+  visiblename: gnupg1
+  version: 1.4.23
+  origversion: 1.4.23-1
+  status: outdated
+  summary: GNU Privacy Guard - a complete and free implementation of the OpenPGP standard.
+  maintainers:
+    - xyne@aur
+    - andrcmdr@aur
+  licenses:
+    - GPL3
   vulnerable: true
 - repo: void_x86_64
   subrepo: x86_64
