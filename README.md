@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,026 · **Forks**: 220 · **Open issues**: 0 · **Contributors**: 71
+- **Stars**: 1,027 · **Forks**: 220 · **Open issues**: 0 · **Contributors**: 71
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 0 | 21 |
-| last60d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 54 |
-| 90d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 66 |
-| last180d | 2026-07-04 | 0 | 0 | 2 | 0 | 0 | 142 |
-| 360d | 2026-01-05 | 0 | 0 | 2 | 0 | 0 | 228 |
-| last720d | 2025-01-10 | 0 | 0 | 2 | 0 | 0 | 664 |
+| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 21 |
+| last60d | 2026-11-02 | 0 | 0 | 1 | 0 | 0 | 54 |
+| 90d | 2026-10-03 | 0 | 0 | 1 | 0 | 0 | 66 |
+| last180d | 2026-07-05 | 0 | 0 | 2 | 0 | 0 | 142 |
+| 360d | 2026-01-06 | 0 | 0 | 2 | 0 | 0 | 228 |
+| last720d | 2025-01-11 | 0 | 0 | 2 | 0 | 0 | 662 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for gnupg lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:43:59Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:54:58Z._
