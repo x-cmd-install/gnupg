@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:54:09Z
+  collectedAt: 2027-01-02T07:34:03Z
 timeline:
   created: 2015-09-07
   lastCommit: 2026-12-19
@@ -19,7 +19,7 @@ popularity:
   watcher: 35
   fork: 220
   release: 0
-  contributor: 71
+  contributor: 70
   pullRequest: 27
   issue: 0
 language:
@@ -41,7 +41,7 @@ language:
 totalBytes: 12547434
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 1
@@ -49,7 +49,7 @@ recent:
     openIssue: 0
     commit: 21
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 1
@@ -57,7 +57,7 @@ recent:
     openIssue: 0
     commit: 54
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 1
@@ -65,7 +65,7 @@ recent:
     openIssue: 0
     commit: 66
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 2
@@ -73,7 +73,7 @@ recent:
     openIssue: 0
     commit: 142
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
     openPR: 2
@@ -81,7 +81,7 @@ recent:
     openIssue: 0
     commit: 228
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 0
     openPR: 2
@@ -97,7 +97,7 @@ total:
   commit: 11382
 ---
 path: /home/runner/.x-repo/github.com/gpg/gnupg
-collectedAt: 2027-01-01T07:54:39Z
+collectedAt: 2027-01-02T07:34:31Z
 loc:
   C:
     code: 291102
